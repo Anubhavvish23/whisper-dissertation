@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.cache/
+.streamlit/secrets.toml
+output/
+dataset/
+samples/*.wav
+*.pt
+*.pth
+.DS_Store

@@ -1,3 +1,15 @@
-openai-whisper
-jiwer
+streamlit>=1.32.0
+openai-whisper>=20231117
 torch
+torchaudio
+transformers>=4.40.0
+sentencepiece
+sacrebleu
+datasets
+jiwer
+spacy>=3.8.0
+textblob
+soundfile
+librosa
+accelerate
+evaluate
